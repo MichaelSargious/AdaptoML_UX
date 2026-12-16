@@ -1,6 +1,20 @@
 # AdaptoML_UX
 An Adaptive Incremental End-to-End ML Framework with Automated Feature Engineering
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Python 3](https://img.shields.io/badge/python-3.x-blue.svg)](https://www.python.org/) [![arXiv](https://img.shields.io/badge/arXiv-2410.17469-b31b1b.svg)](https://arxiv.org/abs/2410.17469)
+
+An AutoML toolkit with a graphical interface for non-AI experts: load a CSV file, choose preprocessing, feature extraction and selection, then train, adapt and evaluate classifiers or regressors without writing code.
+
+**Paper:** [AdaptoML-UX: An Adaptive User-centered GUI-based AutoML Toolkit for Non-AI Experts and HCI Researchers](https://arxiv.org/abs/2410.17469) (Gomaa, Sargious, Krüger, 2024)
+
+## Key Features
+- Graphical interface that guides you through the whole ML workflow
+- Data preprocessing: imputation (simple, multivariate, KNN) and normalization (Normalizer, StandardScaler, MinMaxScaler, MaxAbsScaler, RobustScaler)
+- Automated feature extraction and feature selection; the best method is chosen by a metric you pick
+- Classifiers and regressors with training, prediction and evaluation
+- Incremental learning (batch partial fit) and end-to-end model adaptation, for example per user
+- Save and reload trained models and processed features (.csv, .pkl)
+
 ## Overview
 AdaptoML_UX is an innovative machine learning framework that offers an intuitive graphical user interface. It's designed to streamline and automate key stages in the machine learning workflow, such as feature extraction, selection, and model adaptation, making it more accessible for users with varying levels of expertise in machine learning.
 
